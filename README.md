@@ -1,4 +1,4 @@
-# 中文技术写作与审校工具包
+# TechWrite ZH · 中文技术写作与审校
 
 用中文写清楚工程师要做的事、选择方案的理由，以及现有证据能支持的结论。适用于 README、架构决策说明、技术复盘、操作手册、排障指南、接口文档和版本公告。
 
@@ -38,24 +38,26 @@
 
 仓库根目录就是一个技能。可将仓库克隆到所用工具的技能目录。下面的命令只需选一条，在 PowerShell 或 Bash 中使用。目标目录已有内容时，先检查已有版本，不要覆盖自己的修改。
 
+已用旧名称安装的用户，请先保存本地修改，更新原副本并将技能目录改名为 `techwrite-zh`。如果使用 Git 克隆，建议将 `origin` 更新为新仓库地址，保留原来的 HTTPS 或 SSH 连接方式。
+
 **Codex 个人目录**
 
 ~~~sh
-git clone https://github.com/alieismy/zh-tech-writing-kit.git "$HOME/.agents/skills/zh-tech-writing-kit"
+git clone https://github.com/alieismy/techwrite-zh.git "$HOME/.agents/skills/techwrite-zh"
 ~~~
 
 **Claude Code 个人目录**
 
 ~~~sh
-git clone https://github.com/alieismy/zh-tech-writing-kit.git "$HOME/.claude/skills/zh-tech-writing-kit"
+git clone https://github.com/alieismy/techwrite-zh.git "$HOME/.claude/skills/techwrite-zh"
 ~~~
 
-若只在一个项目使用，可以将 `SKILL.md`、`references/`、`agents/`、`LICENSE` 和 `NOTICE.md` 放到项目的 `.agents/skills/zh-tech-writing-kit/`（Codex）或 `.claude/skills/zh-tech-writing-kit/`（Claude Code）下。保留文件间的相对路径。选用一种安装范围，避免同名副本。加载方式见 [Codex 官方说明](https://learn.chatgpt.com/docs/build-skills) 和 [Claude Code 官方说明](https://code.claude.com/docs/en/skills)。
+若只在一个项目使用，可以将 `SKILL.md`、`references/`、`agents/`、`LICENSE` 和 `NOTICE.md` 放到项目的 `.agents/skills/techwrite-zh/`（Codex）或 `.claude/skills/techwrite-zh/`（Claude Code）下。保留文件间的相对路径。选用一种安装范围，避免同名副本。加载方式见 [Codex 官方说明](https://learn.chatgpt.com/docs/build-skills) 和 [Claude Code 官方说明](https://code.claude.com/docs/en/skills)。
 
-在项目中新开会话，输入以下请求。Claude Code 中将首行的 `$zh-tech-writing-kit` 改为 `/zh-tech-writing-kit`。
+在项目中新开会话，输入以下请求。Claude Code 中将首行的 `$techwrite-zh` 改为 `/techwrite-zh`。
 
 ~~~text
-$zh-tech-writing-kit
+$techwrite-zh
 只审阅下面的发布说明，指出证据不足的地方，不要重写。
 
 测试记录显示，预发布环境的一次导入成功。
