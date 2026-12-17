@@ -1,4 +1,4 @@
 interface:
   display_name: "TechWrite ZH · 中文技术写作与审校"
-  short_description: "编写、审阅和润色中文工程文档，核对操作条件、责任与证据边界"
-  default_prompt: "用 $techwrite-zh 审阅这份中文技术文档，指出哪些表述会让读者误判操作条件或证据强度，先不改原稿。"
+  short_description: "编写与审校 AI 和软件开发技术文档，受控润色中文技术文章及发布终稿"
+  default_prompt: "用 $techwrite-zh 对照所附材料审校这篇中文技术稿，指出读者可能误解的行为、条件和结论，先不改原稿。"
