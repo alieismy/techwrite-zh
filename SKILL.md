@@ -27,6 +27,7 @@ license: MIT
 - 写作或检查面向平台的稿件、改编技术文章或做受限终稿润色时，读[平台稿与受限终稿](references/publication.md)中的相应部分。
 - 遇到权限、条件、数字、接口行为、故障、证据、条款或混合 Markdown 时，读[核对技术含义](references/meaning-and-evidence.md)。同一文档内按段落处理。
 - 需要改善中文表达、减少套话或保留作者口吻时，读[中文编辑方法](references/chinese-editing.md)。命中一个词不等于需要修改。
+- 只校错别字、标点或排版，或需要统一中英文间距、数字与单位、引号时，读[中文排版与校对](references/typography.md)。项目约定优先。
 
 ## 始终保留的边界
 
