@@ -36,7 +36,7 @@ TechWrite ZH 可以独立编写中文项目文档。若同时使用 codex-claude
 - 用 `techwrite-zh` 编写或改编中文技术文章、教程、评测和技术白皮书，也用它审校现有中文技术文档的技术语义、受控润色指定文字。需要独立评审结论时，另走评审流程。
 - 混合稿看读者的主要问题。分析 AI 政策影响的文章用 `rd-writing` 起草，和其他政策、时政稿一样，单独润色或终稿编辑时直接提出要求。讲解如何实现同一项要求的中文技术稿用 `techwrite-zh`，包括核验后的终稿润色。同一版稿件只走一次终稿流程，换平台后只需复核已有改动是否等义。另有改编要求时按新范围处理。
 
-**核对可用版本。** 平台改编、受限终稿和中文排版指南需要 TechWrite ZH `v0.2.0` 或更高版本，`v0.1.0` 不含这些内容。`rd-writing` 的研发文档模式需要 codex-claude-kit `v5.2.0` 或更高版本。不清楚装的是哪个版本时，检查 `techwrite-zh` 下是否有[中文排版](references/typography.md)指南，`rd-writing` 下是否有 `references/engineering-documentation.md`。`v0.2.0` 的技能描述尚未写明上述分工，请直接指定入口。版本更旧时，说明限制，在可用范围内直接提出要求。
+**核对可用版本。** 平台改编、受限终稿和中文排版指南需要 TechWrite ZH `v0.2.0` 或更高版本，`v0.1.0` 不含这些内容。`rd-writing` 的研发文档模式需要 codex-claude-kit `v5.2.0` 或更高版本。不清楚装的是哪个版本时，检查 `techwrite-zh` 下是否有[中文排版](references/typography.md)指南，`rd-writing` 下是否有 `references/engineering-documentation.md`。技能描述从 `v0.2.1` 起写明上述分工，使用 `v0.2.0` 时请直接指定入口。版本更旧时，说明限制，在可用范围内直接提出要求。
 
 ## 成稿、改编与终稿
 
